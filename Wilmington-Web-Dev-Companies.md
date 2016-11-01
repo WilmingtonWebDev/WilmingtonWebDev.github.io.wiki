@@ -1,4 +1,4 @@
-= Web & Design =
+# Web & Design
 - [First Ascent Design](https://www.firstascentdesign.com/)
     - John and Pauline Himics
     - Based out of [TheMillSpace][The Mill Space]
@@ -28,7 +28,7 @@
 - http://digital-vikings.com/
 
 
-= Web/mobile games =
+# Web/mobile games
 - http://www.enterthemonkey.com/
 
 
