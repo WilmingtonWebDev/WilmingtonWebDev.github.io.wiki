@@ -10,3 +10,5 @@
 - Lodash (or Underscore): Funtional Javascript (almost)
 - Scope: `this` is not the object you were looking for!
 - Testing: You know should be doing it. You want to do it. But you don't. Oh the shame!
+- Rapid Prototyping: AKA "Rapid client requirement gathering"
+        - https://library.gv.com/behind-the-scenes-with-blue-bottle-and-gv-bbd7e26e9276#.e30u5j9we
