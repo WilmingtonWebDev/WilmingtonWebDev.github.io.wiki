@@ -12,3 +12,6 @@
 - Testing: You know should be doing it. You want to do it. But you don't. Oh the shame!
 - Rapid Prototyping: AKA "Rapid client requirement gathering"
     - https://library.gv.com/behind-the-scenes-with-blue-bottle-and-gv-bbd7e26e9276#.e30u5j9we
+- Git & Git Workflows
+    - Not using Git? you're "Stupid & Ugly" According to Linus (https://trilemma.technology/2011/11/23/git-for-ugly-and-stupid-people/)
+    - Different types of workflows; Experience from the trenches.
