@@ -3,7 +3,6 @@
     - John and Pauline Himics
     - Based out of [TheMillSpace][The Mill Space]
 
-- [Wilmington Design Co.](https://www.wilmingtondesignco.com/)
 - [Catalyst Visuals](https://catalystvisuals.com/)
 - http://www.mobiusnm.com/
 - http://garnetdesigngroup.com/
